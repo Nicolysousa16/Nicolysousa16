@@ -57,7 +57,7 @@
 
   <h3>✦ Technologies & Tools</h3>
 
-  <img src="https://skillicons.dev/icons?i=java,html,css,vscode,intellij,python&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=java,html,css,vscode,python&theme=dark"/>
 
 </div>
 
@@ -82,7 +82,7 @@
     <img src="https://img.shields.io/badge/GITHUB-222D45?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
-  <a href="https://www.linkedin.com//in/Nicoly Vieira/" target="_blank"">
+  <a href="[https://www.linkedin.com/in/nicoly-vieira/](https://www.linkedin.com/in/nicoly-vieira-01b2a4368?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank"">
     <img src="https://img.shields.io/badge/LINKEDIN-536B98?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
