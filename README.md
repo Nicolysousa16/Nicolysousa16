@@ -21,15 +21,6 @@
 <br>
 
 <div align="center">
-
-  <table>
-    <tr>
-      <td align="center">
-        <h3>✦ GitHub Stats</h3>
-        <img height="160"
-        src="https://github-readme-stats.vercel.app/api?username=Nicolysousa16&show_icons=true&theme=tokyonight&bg_color=101522&title_color=B9A5E8&icon_color=8DA9D6&text_color=E8EDF8&hide_border=true"/>
-      </td>
-
       <td align="center">
         <h3>✦ Top Languages</h3>
         <img height="160"
@@ -80,10 +71,6 @@
 
   <a href="https://github.com/Nicolysousa16">
     <img src="https://img.shields.io/badge/GITHUB-222D45?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="[https://www.linkedin.com/in/nicoly-vieira/](https://www.linkedin.com/in/nicoly-vieira-01b2a4368?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank"">
-    <img src="https://img.shields.io/badge/LINKEDIN-536B98?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
   <a href="mailto:nicolyv648@gmail.com">
